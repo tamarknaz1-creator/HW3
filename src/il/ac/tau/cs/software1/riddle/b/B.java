@@ -20,7 +20,7 @@ public class B {
 	}
 	
 	public B(B other, String s) {
-		other.methodC(s);
+		other.methodC(s); // print s1 of other
 	}
 	
 	public void methodA() {
